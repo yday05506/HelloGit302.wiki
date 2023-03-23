@@ -5,4 +5,4 @@
 ![image](https://user-images.githubusercontent.com/85325266/227065048-2d429e6f-1eb1-42ac-9a20-548b51ae5504.png)
 
 [HaHa](./wiki/SecondPage.md)
-[[여기 클릭[HaHa]] 
+[[HaHa]] 
